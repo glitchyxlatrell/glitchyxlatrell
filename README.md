@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Latrell 👋
 
-<!--
-**glitchyxlatrell/glitchyxlatrell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of Central Florida interested in software engineering, AI/ML, and building practical applications.
 
-Here are some ideas to get you started:
+## 💻 Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages**
+- C
+- Java
+- Python
+
+**Currently Learning**
+- JavaScript / TypeScript
+- React
+- Node.js
+- PostgreSQL
+- Machine Learning
+
+## 🚀 Projects
+
+I'm currently building projects focused on full-stack development and machine learning.
+
+More coming soon!
+
+## 🎓 Education
+
+**University of Central Florida**
+Bachelor of Science in Computer Science
+Burnett Honors College
